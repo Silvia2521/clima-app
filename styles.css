@@ -1,0 +1,51 @@
+body {
+    background-color: #e9ecef;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+ 
+.container {
+    flex: 1;
+}
+
+.city-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+.city-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+
+.weather-container {
+    background: linear-gradient(135deg, #7dacee 0%, #4075fb 100%);
+    color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    margin-top: 20px;
+}
+
+.temp-display {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.weather-detail-box {
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+
+ 
+.section-title {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}

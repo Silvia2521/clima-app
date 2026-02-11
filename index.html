@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta del Clima</title>
+    
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">App del Clima</a>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                 
+                <div class="card shadow mb-4">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">Buscar Ciudad</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="text-muted small">Ingresa el nombre de una ciudad para consultar el clima actual</p>
+                        
+                
+                        <div class="input-group mb-2">
+                            <input type="text" 
+                                   class="form-control" 
+                                   id="searchInput" 
+                                   placeholder="Ejemplo: London, Paris, Mexico City..."
+                                   autocomplete="off">
+                            <button class="btn btn-primary" 
+                                    type="button" 
+                                    id="btnSearch">
+                                Buscar
+                            </button>
+                        </div>
+                        <small class="text-muted">Minimo 3 caracteres para buscar</small>
+                    </div>
+                </div>
+
+     
+                <div id="loadingDiv" class="text-center my-4" style="display: none;">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Cargando...</span>
+                    </div>
+                    <p class="mt-2">Buscando...</p>
+                </div>
+
+                <div id="alertDiv" class="alert alert-warning alert-dismissible fade show" 
+                     role="alert" style="display: none;">
+                    <span id="alertText"></span>
+                    <button type="button" class="btn-close" 
+                            onclick="document.getElementById('alertDiv').style.display='none'"></button>
+                </div>
+                <div id="resultsDiv"></div>
+
+                <!-- Detalle del clima -->
+                <div id="weatherDiv"></div>
+
+            </div>
+        </div>
+    </div>
+ 
+    <footer class="mt-5 py-3 bg-light text-center">
+        <div class="container">
+            <p class="text-muted mb-0">
+                Datos de <a href="https://open-meteo.com" target="_blank">Open-Meteo.com</a>
+            </p>
+        </div>
+    </footer>
+
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
